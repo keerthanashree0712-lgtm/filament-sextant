@@ -1,0 +1,5 @@
+TESTING NOTES
+Test player movement.
+Check game controls.
+Test level progression.
+Verify game functionality.
