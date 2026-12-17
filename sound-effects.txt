@@ -1,0 +1,3 @@
+SOUND EFFECTS
+Sound effects improve the gaming experience.
+Audio feedback can represent player actions.
