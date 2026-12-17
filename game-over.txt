@@ -1,0 +1,3 @@
+GAME OVER
+The game ends when a losing condition occurs.
+Players may restart and try again.
