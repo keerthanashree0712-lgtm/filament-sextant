@@ -1,0 +1,4 @@
+PROJECT SUMMARY
+Filament Sextant is a 2D game development project.
+It focuses on interactive gameplay,
+game design and player engagement.
