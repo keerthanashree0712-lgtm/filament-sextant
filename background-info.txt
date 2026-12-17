@@ -1,0 +1,3 @@
+BACKGROUND INFORMATION
+The background creates the game environment.
+Visual elements improve the game appearance.
