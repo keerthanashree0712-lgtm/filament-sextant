@@ -1,0 +1,4 @@
+Game Name: Filament Sextant
+Game Type: 2D Game
+Platform: Web Browser
+Project: Game Development
