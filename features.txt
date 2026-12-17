@@ -1,0 +1,6 @@
+GAME FEATURES
+Interactive gameplay.
+Player controls.
+Game environment.
+Challenges and objectives.
+Game progression.
