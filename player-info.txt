@@ -1,0 +1,4 @@
+PLAYER INFORMATION
+The player is the main character.
+Player interaction is important for gameplay.
+The objective is to complete game challenges.
