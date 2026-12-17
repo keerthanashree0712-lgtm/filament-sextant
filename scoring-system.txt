@@ -1,0 +1,3 @@
+SCORING SYSTEM
+The scoring system tracks player performance.
+Points can be awarded for completing objectives.
