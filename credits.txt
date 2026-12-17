@@ -1,0 +1,4 @@
+PROJECT CREDITS
+Project Name: Filament Sextant
+Project Type: 2D Game
+Purpose: Educational Game Development
