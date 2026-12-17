@@ -1,0 +1,4 @@
+LEVEL DESIGN
+The game can include multiple levels.
+Each level should provide different challenges.
+Level progression improves gameplay.
