@@ -1,0 +1,5 @@
+GAME CONTROLS
+Arrow Keys: Player Movement
+Spacebar: Main Action
+Enter: Start Game
+Escape: Pause Game
