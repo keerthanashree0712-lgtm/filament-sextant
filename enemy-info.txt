@@ -1,0 +1,3 @@
+ENEMY INFORMATION
+Enemies can provide gameplay challenges.
+Their behaviour should create interesting interactions.
