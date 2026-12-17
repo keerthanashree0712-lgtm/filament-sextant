@@ -1,0 +1,4 @@
+VERSION HISTORY
+Version 1.0 - Initial project.
+Version 1.1 - Documentation updates.
+Version 1.2 - Planned improvements.
